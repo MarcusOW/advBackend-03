@@ -19,5 +19,5 @@ class Post(models.Model):
     ordering = ['-created_on']
     # abstract = True
 
-    def __str__(self):
-      return self.title
+  def __str__(self):
+    return self.title
